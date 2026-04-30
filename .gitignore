@@ -1,0 +1,14 @@
+# nauty build
+nauty2_8_9/
+*.o
+*.a
+*.la
+.libs/
+
+# wyniki
+data_*.csv
+wyniki.csv
+
+# binarki
+sito5
+*.exe
